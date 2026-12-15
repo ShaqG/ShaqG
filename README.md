@@ -12,6 +12,4 @@ I work on LLM serving on Ascend NPUs, focusing on MoE dispatch, expert-parallel 
 
 ## Other projects
 
-- [Prefill Interference Lab](https://github.com/ShaqG/prefill-interference-lab) · Measure how long prompts affect short streaming requests, with client timelines and A5 experiment reports.
-- [MoE RouteCheck](https://github.com/ShaqG/moe-routecheck) · Differential tests for MoE routing, weighted combine, and two-rank expert-parallel communication.
 - [Contribution Canvas](https://github.com/ShaqG/contribution-canvas) · An offline editor for GitHub contribution graph art, with JSON export and a local Git history generator.
