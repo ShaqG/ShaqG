@@ -1,6 +1,6 @@
 ## Hi, I’m ShaqG
 
-I work on LLM serving on Ascend NPUs, focusing on MoE dispatch, expert-parallel communication, and prefill/decode execution.
+I work on DeepSeek-V4.1 inference on Ascend NPUs, focusing on long-context attention, MoE communication, and prefill/decode performance.
 
 **[Play Inference ER](https://shaqg.github.io/inference-er/)** · Four 60-second browser games about the trade-offs behind LLM serving. [Source code](https://github.com/ShaqG/inference-er)
 
